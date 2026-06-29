@@ -1,0 +1,93 @@
+---
+pid: 12948
+cwd: "C:\grokshiftmd"
+command: "python -m http.server 3456 --directory C:\\grokshiftmd"
+started_at: 2026-06-29T18:03:52.434Z
+running_for_ms: 11280001 
+---
+Serving HTTP on :: port 3456 (http://[::]:3456/) ...
+::1 - - [29/Jun/2026 13:03:56] "GET / HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:12] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:19] "GET / HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET / HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/app.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/pages/schedule.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/pages/assignments.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/pages/monthly-report.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/pages/providers.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/pages/categories.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/utils.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:22] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:02:23] code 404, message File not found
+::1 - - [29/Jun/2026 15:02:23] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [29/Jun/2026 15:03:46] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/pages/schedule.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/pages/assignments.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/pages/monthly-report.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/pages/providers.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/pages/categories.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:03:46] "GET /js/utils.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:05:07] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/pages/assignments.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/pages/monthly-report.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/pages/schedule.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/pages/providers.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/pages/categories.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/utils.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:05:07] "GET /js/store.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:56] "GET / HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:56] "GET /css/styles.css HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:56] "GET /js/app.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:56] "GET /js/pages/schedule.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:56] "GET /js/pages/assignments.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/pages/monthly-report.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/pages/providers.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/pages/categories.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/utils.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:21:57] "GET /js/june-2026-seed.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:21:57] code 404, message File not found
+::1 - - [29/Jun/2026 15:21:57] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [29/Jun/2026 15:35:37] "GET / HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] "GET /?refresh=1 HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] "GET /css/styles.css HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/pages/schedule.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/pages/assignments.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/pages/monthly-report.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/pages/providers.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/pages/categories.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/utils.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/june-2026-seed.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/may-2026-seed.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] "GET /js/schedule-seed-shared.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:35:40] code 404, message File not found
+::1 - - [29/Jun/2026 15:35:40] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [29/Jun/2026 15:51:04] "GET / HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:08] "GET /?v=2 HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:08] "GET /css/styles.css HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/app.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/pages/schedule.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/pages/monthly-report.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/pages/categories.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/pages/providers.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/pages/assignments.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/store.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/utils.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/june-2026-seed.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/may-2026-seed.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:51:09] "GET /js/schedule-seed-shared.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /?v=3 HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:56:01] "GET /css/styles.css HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/pages/assignments.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/pages/monthly-report.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/pages/providers.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/pages/categories.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/store.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/utils.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/june-2026-seed.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/april-2026-seed.js HTTP/1.1" 200 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/may-2026-seed.js HTTP/1.1" 304 -
+::1 - - [29/Jun/2026 15:56:01] "GET /js/schedule-seed-shared.js HTTP/1.1" 304 -
